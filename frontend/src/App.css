@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+.form-control::placeholder {
+  color: #e8e8e8 !important;
+}
+
+.form-control:focus {
+  box-shadow: none !important;
+  border: 1px solid #fff !important;
+}
